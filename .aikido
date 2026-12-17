@@ -1,0 +1,5 @@
+safe-chain:
+  npm:
+    minimumPackageAgeExclusions:
+      - '@joshuafolkken/kit'
+  minimumPackageAgeHours: 72
