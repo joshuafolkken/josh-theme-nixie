@@ -28,7 +28,7 @@
 		"@eslint/compat": "^2.1.1",
 		"@eslint/js": "^10.0.1",
 		"@ianvs/prettier-plugin-sort-imports": "^4.7.1",
-		"@joshuafolkken/kit": "^1.4137.0",
+		"@joshuafolkken/kit": "^1.4140.0",
 		"@playwright/test": "^1.66.0",
 		"@stylistic/eslint-plugin": "^6.1.0",
 		"@types/node": "^26.6.12",
@@ -51,7 +51,7 @@
 		"vitest": "^5.1.2"
 	},
 	"peerDependencies": {
-		"@joshuafolkken/kit": ">=1.4137.0"
+		"@joshuafolkken/kit": ">=1.4140.0"
 	},
 	"packageManager": "pnpm@12.29.0",
 	"devEngines": {

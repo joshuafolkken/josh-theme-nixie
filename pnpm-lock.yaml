@@ -201,8 +201,8 @@ importers:
         specifier: ^4.7.1
         version: 4.7.1(prettier@3.10.3)(supports-color@10.2.2)
       '@joshuafolkken/kit':
-        specifier: ^1.4137.0
-        version: 1.4137.0(68faa8d020a3a7cb86c8e2687b9e6988)
+        specifier: ^1.4140.0
+        version: 1.4140.0(2eb5527ba2319f24385a9799a74bea3d)
       '@playwright/test':
         specifier: ^1.66.0
         version: 1.66.0
@@ -247,10 +247,10 @@ importers:
         version: 3.10.3
       prettier-plugin-svelte:
         specifier: ^4.2.0
-        version: 4.2.0(prettier@3.10.3)(svelte@5.61.0(@typescript-eslint/types@8.76.0))
+        version: 4.2.0(prettier@3.10.3)(svelte@5.61.1(@typescript-eslint/types@8.76.0))
       prettier-plugin-tailwindcss:
         specifier: ^0.8.1
-        version: 0.8.1(@ianvs/prettier-plugin-sort-imports@4.7.1(prettier@3.10.3)(supports-color@10.2.2))(prettier-plugin-svelte@4.2.0(prettier@3.10.3)(svelte@5.61.0(@typescript-eslint/types@8.76.0)))(prettier@3.10.3)
+        version: 0.8.1(@ianvs/prettier-plugin-sort-imports@4.7.1(prettier@3.10.3)(supports-color@10.2.2))(prettier-plugin-svelte@4.2.0(prettier@3.10.3)(svelte@5.61.1(@typescript-eslint/types@8.76.0)))(prettier@3.10.3)
       secretlint:
         specifier: ^14.1.0
         version: 14.1.0(supports-color@10.2.2)
@@ -356,8 +356,8 @@ packages:
   '@cspell/dict-companies@3.2.15':
     resolution: {integrity: sha512-v6haYDyoK3qDJZ948MdmGeteM3/cXh0F91kW8N++ALoDHa36I8AuS37XNpLFxrgUwR+7zRJIl3EP9CqjIBxwmA==}
 
-  '@cspell/dict-cpp@7.2.2':
-    resolution: {integrity: sha512-xvJzax13T3OKOqDTHW7CSnJPIUlvSly747SBLNhPPHnaRS0z2mw6Jgh1PB/Kk+EyHfTz++fZ6fo8nkK5B23o6g==}
+  '@cspell/dict-cpp@7.2.3':
+    resolution: {integrity: sha512-sz8DATx2jRZBJ+ywZRPuHrYZpTbDs+lnsIsgUKHJHMhtUOvVmX7uRvt3QLyHcfMSyucE5PETO3QKz9ZZPlRIVQ==}
 
   '@cspell/dict-cryptocurrencies@5.0.6':
     resolution: {integrity: sha512-Kb8l7hl/RwXwl5Cm+Jlt7VgKDAoj7t7HHP/WKBU5yFIpIg60+kyDEw3ENfTQLxHzbzqLMElL2cdDvYh1Q2eiKA==}
@@ -365,8 +365,8 @@ packages:
   '@cspell/dict-csharp@4.0.9':
     resolution: {integrity: sha512-YUB0O1zJQwtkwKDOleQ95uaZoIRbToN3mv1n1fOa/kwJ1Zyr1NvFcyeadgh5TGvOBKxinGZWt1Xk9nrSZb2B4w==}
 
-  '@cspell/dict-css@4.1.3':
-    resolution: {integrity: sha512-lOrJegLxp9sQH7vImBTJuXn7LY/Tx/1vZ4jMjLmRIremHiIdvhfuYKZs+qXJBNcntpTbP/pRUmyF0tHqY2bZ7Q==}
+  '@cspell/dict-css@4.1.4':
+    resolution: {integrity: sha512-loiu2Pi0EVjmKTqutfB6J7QYEjYYYLPiLJ/krjELE+rx8iMdT3qzRoX2TwU2r1qGBcYLhJ2v59Yq8X87kaNzmQ==}
 
   '@cspell/dict-dart@2.3.3':
     resolution: {integrity: sha512-JXQP1m2YUF527v7Prx6OsCyhmyCF1J8AXSTrUe/p54V64VtsnmLdJpKadpMiBSt6ugMwOcv352Ga6wfALSE1rw==}
@@ -374,26 +374,26 @@ packages:
   '@cspell/dict-data-science@2.0.18':
     resolution: {integrity: sha512-0oXBakdUlfscp16KId9d7YYh5Pz+C9fArgjneLjerKaKqDXuQN8byDfi8t36rMyptdFz11mnmHjKr7RuT054LA==}
 
-  '@cspell/dict-django@4.1.7':
-    resolution: {integrity: sha512-94LIxiF/StBTxDkmBhi1eoOX9D/B7gk6pabBvIZFh0gmREAU6ESqU2Wv/RfGARdueMQMPfOJka+vbtL4yKv0oA==}
+  '@cspell/dict-django@4.1.8':
+    resolution: {integrity: sha512-kHUbQMCREkxZDFvEtqm2BD0jbZ2YiUCwFjDOajSp0tGg0PZXh0KPPE37kxjoAaABRL03vFVhtNb0nUCO+eQ9tg==}
 
   '@cspell/dict-docker@1.1.18':
     resolution: {integrity: sha512-o1ol+819+nJzC9qNHr9WUZA40W3dTntjUWgl5pofvvc4JpIs1qfUg8aqcDx2CHR0w1Xg6/+nL1VV0lREz4lzKg==}
 
-  '@cspell/dict-dotnet@5.0.16':
-    resolution: {integrity: sha512-xFFQpBGItEDDZsX/DXgR9xCCmmdmsen5fd/uhsprM3MR683qI+2KS3PFsqwvROSZh1Vz/WJOGnB5t/vuob5QEw==}
+  '@cspell/dict-dotnet@5.0.17':
+    resolution: {integrity: sha512-/uKoy+ufycBsHqdUZJTlguos8RGbl51X4Hwvst2igqQyIal7aJ6RikPxRhGPxGUCMELWXJYmszb6vufuK27c5w==}
 
   '@cspell/dict-elixir@4.0.9':
     resolution: {integrity: sha512-ccORmMaZUpN2tGAWgURJqerIsvA+aOzTX6dmRSsEzBrcGDQ5U4v8gYaman1gP1b87OzG9skPKbVFHyYJMoAUvw==}
 
-  '@cspell/dict-en-common-misspellings@2.2.9':
-    resolution: {integrity: sha512-dUmHktLNhEZuf1nn5qN/y+ZGPSFPkqdkuclwmhC/O7mrnc9nuPC60eIMSRM/2z+aTg15f6ea7uGX/mca3CHRRw==}
+  '@cspell/dict-en-common-misspellings@2.2.10':
+    resolution: {integrity: sha512-fhxKy5tFOOms6TVvwU6CnpIX1nHufIblZApecJzqGzUn/RykABvUeeOnMnQ152drgPGhJoVJuwfvGwAg7VAfQg==}
 
-  '@cspell/dict-en-gb-mit@3.1.34':
-    resolution: {integrity: sha512-PcXir/HWyk5LOq3g2iKqydmdXM9kBjtDVPAnwTinuZOdOYeIJ8OjLAyRz3dS4/NKl5xShiTQNjyVWytK1KraPA==}
+  '@cspell/dict-en-gb-mit@3.1.35':
+    resolution: {integrity: sha512-gqlbXOPqdTMbJD6ldII9pvvf+ZLAq2as2+G1seudyc2UaltvZUyNw/mWtxgAGTKpielj1Q+kVfpbxnPTEHygYg==}
 
-  '@cspell/dict-en_us@4.4.45':
-    resolution: {integrity: sha512-RQBT9gcvjqU53ebzrZT/ZDa3iLLzJICREzRbzgNsvG066maPK8XYFfYDPsfOWJ7FTIy4+B3aEOxC40KJWbH/9A==}
+  '@cspell/dict-en_us@4.4.46':
+    resolution: {integrity: sha512-oXrOpqA/ZOOFmYvziz1X7Rv2qLrHxkGly5gEd9IRcUX53hdfZiHyzoLtCTgQJLWR5X0rQma1r752XBiwLszXEA==}
 
   '@cspell/dict-filetypes@3.0.19':
     resolution: {integrity: sha512-ITW7RMCx0iiT0qoE3NsLSRh20E670ISP6CJ8u3lmOqyQvMpKlxygmikXfPKKMd7vub93Qp0iyR87BTZP1OGqAg==}
@@ -407,14 +407,14 @@ packages:
   '@cspell/dict-fsharp@1.1.2':
     resolution: {integrity: sha512-dTlfaTjsPtOEcKbuN3vJptJGVaCsr6Izh8zh8I62uF59ozwPy/uLapSq8GbOWKkJnLDSoNJj2kZAvtvD0KCjYA==}
 
-  '@cspell/dict-fullstack@3.2.10':
-    resolution: {integrity: sha512-eCnXLC13NsI03+QuZzSnWYr7rMobo1G48FKw6t3UffHnJ4zs+1ZIm5aK+hyaZ7joW94cosNgg9jCduB4+BYC2Q==}
+  '@cspell/dict-fullstack@3.2.11':
+    resolution: {integrity: sha512-vL8v7BOFUQdGrQ4OBgvYBZ7qGmOG1KG48SH0828bUodBx2CQ3x8Y5DOObhBZ3256+q/dx70HoUd1FQNBO5tRUA==}
 
-  '@cspell/dict-gaming-terms@1.1.4':
-    resolution: {integrity: sha512-YG42RiaQOscZtiFZIhXQeHbtYZ0IV9vfaGO5gFoCrnR8eS/RgIkRfjvF1J68px4orY/B8psqdaW2a7V9F3lcNg==}
+  '@cspell/dict-gaming-terms@1.1.5':
+    resolution: {integrity: sha512-SrS8qr3yiZ9g0XjbssorRnMcQlb0AYhi95NbRZUoPxcx7JjTpaFvUVWpGAFwr838wvO4/xC1vLIPHl51ExIcrA==}
 
-  '@cspell/dict-git@3.1.3':
-    resolution: {integrity: sha512-gAZrnAfm0Q8KU8k0QoC0HN+tc4mQlrcIyRNZ6Vuz1CvI+lFETXt37I92zD+FeryUwzbmo2WseOYTOsLKvsxLeg==}
+  '@cspell/dict-git@3.1.4':
+    resolution: {integrity: sha512-8OXOm+9MufCUrn06fkOiU7d8UakmJKD47NfZtsT05PpEZDdKfF409efOtzUJVVnAJhACOWdC1yPcTyFkoebOVA==}
 
   '@cspell/dict-golang@6.0.31':
     resolution: {integrity: sha512-5HKTXrJX8hq+UIosubeYL3kXhyZ0wJvYLNLcBYO+UAePg9fbtIIe9GSux55vJfA2MtN1kYK3j2dNdo2GXwR79Q==}
@@ -455,10 +455,10 @@ packages:
   '@cspell/dict-makefile@1.0.6':
     resolution: {integrity: sha512-ckCKxHAPNVRUO93POgtrh4V3g5+AdTVFBy9c9aUKpBFh6GiTtcj9Ppmuphlkry8Tb+OcbqoW+6bsU9E9cqpFpw==}
 
-  '@cspell/dict-markdown@2.0.20':
-    resolution: {integrity: sha512-PvxTU1v0/CAEjegJyjEYW5tFDi7GIWbOPgs4Na8/dXARM8rWt58xR1ttYNk2MFs4YtPNpOfuSdSqCHTpCtKc8w==}
+  '@cspell/dict-markdown@2.0.21':
+    resolution: {integrity: sha512-D7CrU9EGHH5MKN+iWgYSswZRvT8ARwwG+OuplA4ExJzxPSIH14+o7HsFn+DWWgbGSEtF8wsgDv7MJZZtCtkI6Q==}
     peerDependencies:
-      '@cspell/dict-css': ^4.1.3
+      '@cspell/dict-css': ^4.1.4
       '@cspell/dict-html': ^4.0.17
       '@cspell/dict-html-symbol-entities': ^4.0.6
       '@cspell/dict-typescript': ^3.2.4
@@ -469,8 +469,8 @@ packages:
   '@cspell/dict-node@5.0.10':
     resolution: {integrity: sha512-8PJqftH3RDgdt5oyBPJehX4GuS+gP/t1Jyul3tIX+Qohdww+e26Q6nr8Pq/FDWUujujh+as2jWe71X6QLDp2cw==}
 
-  '@cspell/dict-npm@5.2.61':
-    resolution: {integrity: sha512-uopgZJIHiLgF0NhLeWKmo4axWZ5onLJ1rLxjV+st9sNFt7PDIbeWQeZ6WifvmWV76sbITkIB5EFDitIOOcC46g==}
+  '@cspell/dict-npm@5.2.62':
+    resolution: {integrity: sha512-1G6duP9BrsB9nlIyfLc5ziCa1jf0+Ijzu+pfIyAzxR0ukyDgDkMhKVOpd8C9TVm6HiChokakgVzN7Qd49z0L0A==}
 
   '@cspell/dict-php@4.1.4':
     resolution: {integrity: sha512-Ru4GJ8cGcqK9D1KPm931zrFdaBqIag1liAs0DgR0DlYWW7Ehb4k0In/mPDEsGYHcBodVfxFjs64GCZKJfSjKtg==}
@@ -499,8 +499,8 @@ packages:
   '@cspell/dict-shell@1.2.1':
     resolution: {integrity: sha512-wRHVfbBpGZl3NqmfZiBeP19Hfz3Decf7QMguBxD53+A6hGKChE0C6IJ/0suS43hCs/qaJ3leVdoxpjqhVxjz7Q==}
 
-  '@cspell/dict-software-terms@5.4.14':
-    resolution: {integrity: sha512-UicntSZNyL4Dm9UETAENSSh5eK707FuemnOmGegq2cxmFDGH42L/8o3FHpXIBVrdOY+IiOyL0ujJw19Xd78lOQ==}
+  '@cspell/dict-software-terms@5.4.16':
+    resolution: {integrity: sha512-SvD4j6rmSG7NNQB4ZL/sooDmTkLl5+mGGFLPBUuhJ+krI7H+Bj5EqKT00iJCyPptbIcbulvBHuGJZpwnlwhpHg==}
 
   '@cspell/dict-sql@2.2.2':
     resolution: {integrity: sha512-ghFRARS4PTVTM/a5cvzAVwBhNo31tii+riBD429MxhhFQMiUUUHXIWefQ9F9JsMxBNYqCZ/2fxPsCXQscFe9ag==}
@@ -788,8 +788,8 @@ packages:
   '@isaacs/nonrecursive-glob-match@1.1.0':
     resolution: {integrity: sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw==}
 
-  '@joshuafolkken/kit@1.4137.0':
-    resolution: {integrity: sha512-fAgRoDs83XWlAPsrowGvHCoa3WG0Hvsi/xtwZQWcRAJF11/Ar5GOv9KoUbmbAtLNjHcrX/rA5KnOeg8lghgOjQ==}
+  '@joshuafolkken/kit@1.4140.0':
+    resolution: {integrity: sha512-VyXTn+7h4Zm7ICtgEbEVEe9ct7ER3Y9EZtcdK0ka067bph/QtMRMEGu67rWZnAsd9ekKN5E5/VXbkZeB8vQMew==}
     engines: {node: ^22.19.0 || ^24.0.0 || >=26.0.0}
     hasBin: true
     peerDependencies:
@@ -1793,8 +1793,8 @@ packages:
     resolution: {integrity: sha512-hsBTNUqQTDwkWtcdYI2i06Y/nUBEsNEDJKjWdigLvegy8kDuJAS8uRlpkkcQpyEXL0Z/pjDy5HBmMjRCJ2gq+g==}
     engines: {node: '>= 4'}
 
-  ignore@7.0.17:
-    resolution: {integrity: sha512-0c3zcBRlWmcKhcIQWckzkYncJRv5HHB8O32wO/FcWL8DDXWDJgiEF6SX9ThbTv5h/eZ+xJK+VvDjjQ+cQJhp3Q==}
+  ignore@7.0.18:
+    resolution: {integrity: sha512-bI/oTzsM5+A0ZoAToYlhqkGAsbmxf8P2umUxhZXW12h2OzBYmy5BqRITFzd7FIzbS7fK15X4t6JmyzXgzdel+g==}
     engines: {node: '>= 4'}
 
   import-fresh@4.0.1:
@@ -2398,8 +2398,8 @@ packages:
     resolution: {integrity: sha512-FL/q/YePS4tFFTNiBOR+zPk2ZrKheqNtmTJ/9OUZ4e1wKHJofDbGQSmSsxS0XNnabSkqexryCaXGvEKz1vf9UQ==}
     engines: {node: '>=20'}
 
-  svelte@5.61.0:
-    resolution: {integrity: sha512-XRrFBqxmxrG3E/XYjxjq0fplc+fjIS//mR6+3jJqybxWoClOMQ+zmByv/j1nY5oLwLfTvZCzBjbMCDLq5wdNUA==}
+  svelte@5.61.1:
+    resolution: {integrity: sha512-2YU/U7NOZETqZwyug2CM/tGF361yMEq6XwRvs1pArKGUixpLTbPKUN8oFuDi26Vtzj0QDuullT3NEAuRW4j0FQ==}
     engines: {node: '>=18'}
 
   terminal-link@5.0.0:
@@ -2688,26 +2688,26 @@ snapshots:
       '@cspell/dict-aws': 4.0.18
       '@cspell/dict-bash': 4.2.4
       '@cspell/dict-companies': 3.2.15
-      '@cspell/dict-cpp': 7.2.2
+      '@cspell/dict-cpp': 7.2.3
       '@cspell/dict-cryptocurrencies': 5.0.6
       '@cspell/dict-csharp': 4.0.9
-      '@cspell/dict-css': 4.1.3
+      '@cspell/dict-css': 4.1.4
       '@cspell/dict-dart': 2.3.3
       '@cspell/dict-data-science': 2.0.18
-      '@cspell/dict-django': 4.1.7
+      '@cspell/dict-django': 4.1.8
       '@cspell/dict-docker': 1.1.18
-      '@cspell/dict-dotnet': 5.0.16
+      '@cspell/dict-dotnet': 5.0.17
       '@cspell/dict-elixir': 4.0.9
-      '@cspell/dict-en-common-misspellings': 2.2.9
-      '@cspell/dict-en-gb-mit': 3.1.34
-      '@cspell/dict-en_us': 4.4.45
+      '@cspell/dict-en-common-misspellings': 2.2.10
+      '@cspell/dict-en-gb-mit': 3.1.35
+      '@cspell/dict-en_us': 4.4.46
       '@cspell/dict-filetypes': 3.0.19
       '@cspell/dict-flutter': 1.1.2
       '@cspell/dict-fonts': 4.0.7
       '@cspell/dict-fsharp': 1.1.2
-      '@cspell/dict-fullstack': 3.2.10
-      '@cspell/dict-gaming-terms': 1.1.4
-      '@cspell/dict-git': 3.1.3
+      '@cspell/dict-fullstack': 3.2.11
+      '@cspell/dict-gaming-terms': 1.1.5
+      '@cspell/dict-git': 3.1.4
       '@cspell/dict-golang': 6.0.31
       '@cspell/dict-google': 1.0.10
       '@cspell/dict-haskell': 4.0.7
@@ -2721,10 +2721,10 @@ snapshots:
       '@cspell/dict-lorem-ipsum': 4.0.6
       '@cspell/dict-lua': 4.0.9
       '@cspell/dict-makefile': 1.0.6
-      '@cspell/dict-markdown': 2.0.20(@cspell/dict-css@4.1.3)(@cspell/dict-html-symbol-entities@4.0.6)(@cspell/dict-html@4.0.17)(@cspell/dict-typescript@3.2.4)
+      '@cspell/dict-markdown': 2.0.21(@cspell/dict-css@4.1.4)(@cspell/dict-html-symbol-entities@4.0.6)(@cspell/dict-html@4.0.17)(@cspell/dict-typescript@3.2.4)
       '@cspell/dict-monkeyc': 1.1.3
       '@cspell/dict-node': 5.0.10
-      '@cspell/dict-npm': 5.2.61
+      '@cspell/dict-npm': 5.2.62
       '@cspell/dict-php': 4.1.4
       '@cspell/dict-powershell': 5.0.18
       '@cspell/dict-public-licenses': 2.0.18
@@ -2734,7 +2734,7 @@ snapshots:
       '@cspell/dict-rust': 4.1.3
       '@cspell/dict-scala': 5.0.12
       '@cspell/dict-shell': 1.2.1
-      '@cspell/dict-software-terms': 5.4.14
+      '@cspell/dict-software-terms': 5.4.16
       '@cspell/dict-sql': 2.2.2
       '@cspell/dict-svelte': 1.0.8
       '@cspell/dict-swift': 2.0.7
@@ -2775,31 +2775,31 @@ snapshots:
 
   '@cspell/dict-companies@3.2.15': {}
 
-  '@cspell/dict-cpp@7.2.2': {}
+  '@cspell/dict-cpp@7.2.3': {}
 
   '@cspell/dict-cryptocurrencies@5.0.6': {}
 
   '@cspell/dict-csharp@4.0.9': {}
 
-  '@cspell/dict-css@4.1.3': {}
+  '@cspell/dict-css@4.1.4': {}
 
   '@cspell/dict-dart@2.3.3': {}
 
   '@cspell/dict-data-science@2.0.18': {}
 
-  '@cspell/dict-django@4.1.7': {}
+  '@cspell/dict-django@4.1.8': {}
 
   '@cspell/dict-docker@1.1.18': {}
 
-  '@cspell/dict-dotnet@5.0.16': {}
+  '@cspell/dict-dotnet@5.0.17': {}
 
   '@cspell/dict-elixir@4.0.9': {}
 
-  '@cspell/dict-en-common-misspellings@2.2.9': {}
+  '@cspell/dict-en-common-misspellings@2.2.10': {}
 
-  '@cspell/dict-en-gb-mit@3.1.34': {}
+  '@cspell/dict-en-gb-mit@3.1.35': {}
 
-  '@cspell/dict-en_us@4.4.45': {}
+  '@cspell/dict-en_us@4.4.46': {}
 
   '@cspell/dict-filetypes@3.0.19': {}
 
@@ -2809,11 +2809,11 @@ snapshots:
 
   '@cspell/dict-fsharp@1.1.2': {}
 
-  '@cspell/dict-fullstack@3.2.10': {}
+  '@cspell/dict-fullstack@3.2.11': {}
 
-  '@cspell/dict-gaming-terms@1.1.4': {}
+  '@cspell/dict-gaming-terms@1.1.5': {}
 
-  '@cspell/dict-git@3.1.3': {}
+  '@cspell/dict-git@3.1.4': {}
 
   '@cspell/dict-golang@6.0.31': {}
 
@@ -2841,9 +2841,9 @@ snapshots:
 
   '@cspell/dict-makefile@1.0.6': {}
 
-  '@cspell/dict-markdown@2.0.20(@cspell/dict-css@4.1.3)(@cspell/dict-html-symbol-entities@4.0.6)(@cspell/dict-html@4.0.17)(@cspell/dict-typescript@3.2.4)':
+  '@cspell/dict-markdown@2.0.21(@cspell/dict-css@4.1.4)(@cspell/dict-html-symbol-entities@4.0.6)(@cspell/dict-html@4.0.17)(@cspell/dict-typescript@3.2.4)':
     dependencies:
-      '@cspell/dict-css': 4.1.3
+      '@cspell/dict-css': 4.1.4
       '@cspell/dict-html': 4.0.17
       '@cspell/dict-html-symbol-entities': 4.0.6
       '@cspell/dict-typescript': 3.2.4
@@ -2852,7 +2852,7 @@ snapshots:
 
   '@cspell/dict-node@5.0.10': {}
 
-  '@cspell/dict-npm@5.2.61': {}
+  '@cspell/dict-npm@5.2.62': {}
 
   '@cspell/dict-php@4.1.4': {}
 
@@ -2874,7 +2874,7 @@ snapshots:
 
   '@cspell/dict-shell@1.2.1': {}
 
-  '@cspell/dict-software-terms@5.4.14': {}
+  '@cspell/dict-software-terms@5.4.16': {}
 
   '@cspell/dict-sql@2.2.2': {}
 
@@ -3055,7 +3055,7 @@ snapshots:
 
   '@isaacs/nonrecursive-glob-match@1.1.0': {}
 
-  '@joshuafolkken/kit@1.4137.0(68faa8d020a3a7cb86c8e2687b9e6988)':
+  '@joshuafolkken/kit@1.4140.0(2eb5527ba2319f24385a9799a74bea3d)':
     dependencies:
       '@xterm/addon-fit': 0.11.0
       '@xterm/addon-webgl': 0.19.0
@@ -3091,8 +3091,8 @@ snapshots:
       eslint-plugin-unicorn: 81.0.2(eslint@10.17.0(supports-color@10.2.2))(typescript@6.0.3)
       globals: 17.15.0
       prettier: 3.10.3
-      prettier-plugin-svelte: 4.2.0(prettier@3.10.3)(svelte@5.61.0(@typescript-eslint/types@8.76.0))
-      prettier-plugin-tailwindcss: 0.8.1(@ianvs/prettier-plugin-sort-imports@4.7.1(prettier@3.10.3)(supports-color@10.2.2))(prettier-plugin-svelte@4.2.0(prettier@3.10.3)(svelte@5.61.0(@typescript-eslint/types@8.76.0)))(prettier@3.10.3)
+      prettier-plugin-svelte: 4.2.0(prettier@3.10.3)(svelte@5.61.1(@typescript-eslint/types@8.76.0))
+      prettier-plugin-tailwindcss: 0.8.1(@ianvs/prettier-plugin-sort-imports@4.7.1(prettier@3.10.3)(supports-color@10.2.2))(prettier-plugin-svelte@4.2.0(prettier@3.10.3)(svelte@5.61.1(@typescript-eslint/types@8.76.0)))(prettier@3.10.3)
       typescript: 6.0.3
       typescript-eslint: 8.76.0(eslint@10.17.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
     transitivePeerDependencies:
@@ -3299,7 +3299,7 @@ snapshots:
       '@typescript-eslint/utils': 8.76.0(eslint@10.17.0(supports-color@10.2.2))(supports-color@10.2.2)(typescript@6.0.3)
       '@typescript-eslint/visitor-keys': 8.76.0
       eslint: 10.17.0(supports-color@10.2.2)
-      ignore: 7.0.17
+      ignore: 7.0.18
       natural-compare: 1.4.0
       ts-api-utils: 2.5.0(typescript@6.0.3)
       typescript: 6.0.3
@@ -4026,7 +4026,7 @@ snapshots:
 
   ignore@5.3.2: {}
 
-  ignore@7.0.17: {}
+  ignore@7.0.18: {}
 
   import-fresh@4.0.1: {}
 
@@ -4334,17 +4334,17 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier-plugin-svelte@4.2.0(prettier@3.10.3)(svelte@5.61.0(@typescript-eslint/types@8.76.0)):
+  prettier-plugin-svelte@4.2.0(prettier@3.10.3)(svelte@5.61.1(@typescript-eslint/types@8.76.0)):
     dependencies:
       prettier: 3.10.3
-      svelte: 5.61.0(@typescript-eslint/types@8.76.0)
+      svelte: 5.61.1(@typescript-eslint/types@8.76.0)
 
-  prettier-plugin-tailwindcss@0.8.1(@ianvs/prettier-plugin-sort-imports@4.7.1(prettier@3.10.3)(supports-color@10.2.2))(prettier-plugin-svelte@4.2.0(prettier@3.10.3)(svelte@5.61.0(@typescript-eslint/types@8.76.0)))(prettier@3.10.3):
+  prettier-plugin-tailwindcss@0.8.1(@ianvs/prettier-plugin-sort-imports@4.7.1(prettier@3.10.3)(supports-color@10.2.2))(prettier-plugin-svelte@4.2.0(prettier@3.10.3)(svelte@5.61.1(@typescript-eslint/types@8.76.0)))(prettier@3.10.3):
     dependencies:
       prettier: 3.10.3
     optionalDependencies:
       '@ianvs/prettier-plugin-sort-imports': 4.7.1(prettier@3.10.3)(supports-color@10.2.2)
-      prettier-plugin-svelte: 4.2.0(prettier@3.10.3)(svelte@5.61.0(@typescript-eslint/types@8.76.0))
+      prettier-plugin-svelte: 4.2.0(prettier@3.10.3)(svelte@5.61.1(@typescript-eslint/types@8.76.0))
 
   prettier@3.10.3: {}
 
@@ -4492,7 +4492,7 @@ snapshots:
       has-flag: 5.0.1
       supports-color: 10.2.2
 
-  svelte@5.61.0(@typescript-eslint/types@8.76.0):
+  svelte@5.61.1(@typescript-eslint/types@8.76.0):
     dependencies:
       '@jridgewell/remapping': 2.3.5
       '@jridgewell/sourcemap-codec': 1.6.0
