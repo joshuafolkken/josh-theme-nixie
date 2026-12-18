@@ -1,6 +1,6 @@
 {
 	"name": "@joshuafolkken/josh-theme-nixie",
-	"version": "0.1.0",
+	"version": "0.3.0",
 	"description": "NIXIE theme for kit's run:board",
 	"license": "MIT",
 	"files": [
